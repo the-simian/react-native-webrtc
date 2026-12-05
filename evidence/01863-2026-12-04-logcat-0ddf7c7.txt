@@ -1,0 +1,244 @@
+===== midcall (app process only)
+12-04 19:50:09.573 26965 27023 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:50:14.859 26965 27039 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:50:15.038 26965 27039 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:50:15.048 26965 27043 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:50:15.053 26965 27039 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:50:20.791 26965 27023 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:50:20.796 26965 27043 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:50:21.805 26965 27023 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:51:00.093 26965 27185 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:51:00.239 26965 27185 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:51:00.261 26965 27189 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:51:00.275 26965 27185 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:51:06.048 26965 27185 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:51:06.055 26965 27189 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:51:06.134 26965 27185 I ReactNativeJS: RNW_REPRO call closed
+
+===== noCall (app process only)
+12-04 19:51:13.809 27360 27392 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:51:19.820 27360 27392 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:51:26.473 27360 27486 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:51:26.820 27360 27486 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:51:26.850 27360 27490 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:51:26.905 27360 27486 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:51:32.647 27360 27490 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:51:32.647 27360 27486 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:51:32.751 27360 27486 I ReactNativeJS: RNW_REPRO call closed
+
+===== afterHangup (app process only)
+12-04 19:51:40.522 27625 27657 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:51:45.612 27625 27672 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:51:45.764 27625 27672 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:51:45.774 27625 27677 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:51:45.794 27625 27672 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:51:52.216 27625 27672 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:51:52.218 27625 27677 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:51:52.315 27625 27672 I ReactNativeJS: RNW_REPRO call closed
+12-04 19:52:04.097 27625 27657 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:52:05.843 27625 27657 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:52:13.993 27625 27839 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:52:15.158 27625 27839 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:52:15.216 27625 27843 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:52:15.252 27625 27839 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:52:21.153 27625 27839 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:52:21.163 27625 27843 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:52:21.281 27625 27839 I ReactNativeJS: RNW_REPRO call closed
+
+===== video (app process only)
+12-04 19:52:29.049 27983 28018 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:52:34.236 27983 28033 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:52:34.325 27983 28110 D CameraCaptureController: failed to find device with id: null
+12-04 19:52:34.427 27983 28112 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraOpening: cameraName=1
+12-04 19:52:34.694 27983 28033 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:52:34.786 27983 28038 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:52:34.831 27983 28033 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:52:40.320 27983 28018 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:52:40.337 27983 28038 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:52:40.778 27983 28112 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraClosed
+12-04 19:52:40.778 27983 28110 I org.webrtc.Logging: SurfaceTextureHelper: dispose()
+12-04 19:52:42.185 27983 28018 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:52:48.073 27983 28240 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:52:48.119 27983 28110 D CameraCaptureController: failed to find device with id: null
+12-04 19:52:48.130 27983 28302 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraOpening: cameraName=1
+12-04 19:52:48.257 27983 28240 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:52:48.283 27983 28244 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:52:48.296 27983 28240 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:52:54.003 27983 28240 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:52:54.008 27983 28244 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:52:54.480 27983 28302 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraClosed
+12-04 19:52:54.480 27983 28110 I org.webrtc.Logging: SurfaceTextureHelper: dispose()
+12-04 19:52:54.488 27983 28240 I ReactNativeJS: RNW_REPRO call closed
+
+===== muted (app process only)
+12-04 19:53:06.288 28433 28466 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:53:11.826 28433 28489 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:53:12.486 28433 28489 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:53:12.575 28433 28494 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:53:12.722 28433 28489 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:53:18.618 28433 28489 I ReactNativeJS: RNW_REPRO muted
+12-04 19:53:22.015 28433 28489 I ReactNativeJS: RNW_REPRO unmuted
+12-04 19:53:25.366 28433 28489 I ReactNativeJS: RNW_REPRO muted
+12-04 19:53:30.011 28433 28466 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:53:30.020 28433 28494 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:53:31.039 28433 28466 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:53:37.864 28433 28707 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:53:38.032 28433 28707 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:53:38.042 28433 28711 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:53:38.047 28433 28707 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:53:43.783 28433 28707 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:53:43.785 28433 28711 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:53:43.859 28433 28707 I ReactNativeJS: RNW_REPRO call closed
+
+===== releasedTrack (app process only)
+12-04 19:53:52.913 28849 28880 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:54:06.997 28849 28900 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:54:08.629 28849 28900 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:54:08.749 28849 28905 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:54:08.757 28849 28900 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:54:14.987 28849 28900 I ReactNativeJS: RNW_REPRO audio track released
+12-04 19:54:19.591 28849 28880 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:54:19.596 28849 28905 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:54:20.760 28849 28880 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:54:27.423 28849 29093 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:54:27.546 28849 29093 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:54:27.555 28849 29097 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:54:27.564 28849 29093 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:54:33.326 28849 29093 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:54:33.336 28849 29097 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:54:33.421 28849 29093 I ReactNativeJS: RNW_REPRO call closed
+
+===== connecting (app process only)
+12-04 19:54:41.028 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:54:46.745 29315 29383 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:54:47.008 29315 29383 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:54:47.010 29315 29383 I ReactNativeJS: RNW_REPRO reloading 31 ms into connecting
+12-04 19:54:47.037 29315 29390 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:54:47.051 29315 29383 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:54:47.103 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:54:47.107 29315 29390 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:54:48.079 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:54:55.492 29315 29505 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:54:55.622 29315 29505 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:54:55.622 29315 29505 I ReactNativeJS: RNW_REPRO reloading 33 ms into connecting
+12-04 19:54:55.633 29315 29509 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:54:55.638 29315 29505 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:54:55.705 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:54:55.707 29315 29509 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:54:56.790 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:04.378 29315 29603 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:04.508 29315 29603 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:04.509 29315 29603 I ReactNativeJS: RNW_REPRO reloading 10 ms into connecting
+12-04 19:55:04.523 29315 29607 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:04.535 29315 29603 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:04.542 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:04.546 29315 29607 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:55:05.760 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:13.337 29315 29673 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:13.485 29315 29673 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:13.487 29315 29673 I ReactNativeJS: RNW_REPRO reloading 29 ms into connecting
+12-04 19:55:13.504 29315 29677 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:13.510 29315 29673 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:13.552 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:13.556 29315 29677 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:55:14.996 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:22.206 29315 29746 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:22.378 29315 29746 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:22.381 29315 29746 I ReactNativeJS: RNW_REPRO reloading 20 ms into connecting
+12-04 19:55:22.391 29315 29750 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:22.403 29315 29746 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:22.500 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:22.504 29315 29750 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:55:23.751 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:31.299 29315 29826 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:31.481 29315 29826 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:31.481 29315 29826 I ReactNativeJS: RNW_REPRO reloading 31 ms into connecting
+12-04 19:55:31.491 29315 29830 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:31.496 29315 29826 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:31.570 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:31.581 29315 29830 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:55:33.186 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:41.292 29315 29893 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:41.521 29315 29893 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:41.522 29315 29893 I ReactNativeJS: RNW_REPRO reloading 16 ms into connecting
+12-04 19:55:41.535 29315 29897 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:41.543 29315 29893 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:41.603 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:41.617 29315 29897 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:55:43.122 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:50.315 29315 29964 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:50.495 29315 29964 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:50.496 29315 29964 I ReactNativeJS: RNW_REPRO reloading 47 ms into connecting
+12-04 19:55:50.508 29315 29968 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:50.528 29315 29964 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:50.586 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:50.590 29315 29968 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:55:51.885 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:55:59.166 29315 30031 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:55:59.322 29315 30031 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:55:59.323 29315 30031 I ReactNativeJS: RNW_REPRO reloading 9 ms into connecting
+12-04 19:55:59.336 29315 30035 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:55:59.341 29315 30031 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:55:59.389 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:55:59.394 29315 30035 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:56:00.539 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:56:08.093 29315 30098 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:56:08.236 29315 30098 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:56:08.237 29315 30098 I ReactNativeJS: RNW_REPRO reloading 46 ms into connecting
+12-04 19:56:08.245 29315 30102 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:56:08.254 29315 30098 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:56:08.324 29315 29367 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:56:08.333 29315 30102 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:56:09.572 29315 29367 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:56:19.009 29315 30166 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:56:20.085 29315 30166 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:56:20.141 29315 30174 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:56:20.212 29315 30166 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:56:26.930 29315 30166 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:56:27.010 29315 30174 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:56:27.276 29315 30166 I ReactNativeJS: RNW_REPRO call closed
+
+===== screenStart (app process only)
+12-04 19:56:35.887 30378 30411 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:56:42.628 30378 30430 I ReactNativeJS: RNW_REPRO screen requested
+12-04 19:56:49.477 30378 30378 I MediaProjectionService: Media projection service started
+12-04 19:56:49.560 30378 30586 I org.webrtc.Logging: SurfaceTextureHelper: Setting listener to org.webrtc.ScreenCapturerAndroid@151205c
+12-04 19:56:49.570 30378 30430 I ReactNativeJS: RNW_REPRO screen sharing
+12-04 19:56:49.587 30378 30411 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:56:49.607 30378 30429 V MediaProjection: Dispatch stop to 0 callbacks.
+12-04 19:56:49.613 30378 30510 I org.webrtc.Logging: SurfaceTextureHelper: dispose()
+12-04 19:56:50.684 30378 30394 W System  : A resource failed to call Surface.release. 
+12-04 19:56:50.685 30378 30394 W System  : A resource failed to call Surface.release. 
+12-04 19:56:50.728 30378 30411 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+
+===== screenActive (app process only)
+12-04 19:56:59.883 30653 30686 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:57:05.678 30653 30703 I ReactNativeJS: RNW_REPRO screen requested
+12-04 19:57:12.149 30653 30653 I MediaProjectionService: Media projection service started
+12-04 19:57:12.209 30653 30849 I org.webrtc.Logging: SurfaceTextureHelper: Setting listener to org.webrtc.ScreenCapturerAndroid@dce8718
+12-04 19:57:12.214 30653 30703 I ReactNativeJS: RNW_REPRO screen sharing
+12-04 19:57:17.772 30653 30686 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:57:17.788 30653 30672 V MediaProjection: Dispatch stop to 0 callbacks.
+12-04 19:57:17.790 30653 30776 I org.webrtc.Logging: SurfaceTextureHelper: dispose()
+12-04 19:57:18.757 30653 30668 W System  : A resource failed to call Surface.release. 
+12-04 19:57:18.758 30653 30668 W System  : A resource failed to call Surface.release. 
+12-04 19:57:18.820 30653 30686 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+
+===== twoReloads (app process only)
+12-04 19:57:28.138 30956 30990 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:57:34.588 30956 31005 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:57:35.310 30956 31005 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:57:35.332 30956 31010 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:57:35.341 30956 31005 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:57:41.104 30956 30990 D com.oney.WebRTCModule.WebRTCModule: invalidate()
+12-04 19:57:41.108 30956 31010 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:57:42.508 30956 30990 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:57:46.883 30956 30990 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:57:53.158 30956 31179 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:57:53.298 30956 31179 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:57:53.310 30956 31183 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:57:53.325 30956 31179 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:57:59.069 30956 31179 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:57:59.076 30956 31183 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:57:59.202 30956 31179 I ReactNativeJS: RNW_REPRO call closed
+

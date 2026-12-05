@@ -1,0 +1,169 @@
+APK: kit-npm-155.0.2.apk sha256=e73cd4a75ac34745436f0cbba4e608471dce5cc7080fa97323b0cfabb4aa6825
+Device: sdk_gphone64_x86_64, Android API 34
+Date: 2026-12-05T01:42:28Z
+Installed.
+
+== midcall
+  [19:42:38] launched, pid=22838
+  [19:42:38] before call: pid=22838 recording sessions: []
+  [19:42:42] tap 'Start call'
+  [19:42:43] call connected
+  [19:42:45] in call: pid=22838 recording sessions: [2273 ]
+  [19:42:47] tap 'Reload JS'
+  [19:42:51] JS reloaded
+  [19:42:54] after reload: pid=22838 recording sessions: [2273 ]
+  [19:43:04] after reload +10 s: pid=22838 recording sessions: [2273 ]
+  [19:43:25] after reload +30 s: pid=22838 recording sessions: [2273 ]
+  [19:43:28] tap 'Start call'
+  [19:43:29] call connected
+  [19:43:31] second call: pid=22838 recording sessions: [2273 2289 ]
+  microphone conflict warnings so far: 1
+  [19:43:34] tap 'Hang up'
+  [19:43:39] second call hung up: pid=22838 recording sessions: [2273 ]
+  result: pid at start=22838, pid now=22838, crash-buffer entries for app=0
+
+== noCall
+  [19:43:50] launched, pid=23271
+  [19:43:52] tap 'Reload JS'
+  [19:43:55] JS reloaded
+  [19:43:58] after reload with no call: pid=23271 recording sessions: []
+  [19:44:00] tap 'Start call'
+  [19:44:01] call connected
+  [19:44:03] call after reload: pid=23271 recording sessions: [2305 ]
+  [19:44:06] tap 'Hang up'
+  [19:44:11] hung up: pid=23271 recording sessions: []
+  result: pid at start=23271, pid now=23271, crash-buffer entries for app=0
+
+== afterHangup
+  [19:44:16] launched, pid=23541
+  [19:44:18] tap 'Start call'
+  [19:44:21] call connected
+  [19:44:26] tap 'Hang up'
+  [19:44:31] hung up: pid=23541 recording sessions: []
+  [19:44:33] tap 'Reload JS'
+  [19:44:35] JS reloaded
+  [19:44:38] after reload: pid=23541 recording sessions: []
+  [19:44:41] tap 'Start call'
+  [19:44:42] call connected
+  [19:44:44] call after reload: pid=23541 recording sessions: [2337 ]
+  [19:44:47] tap 'Hang up'
+  [19:44:52] hung up: pid=23541 recording sessions: []
+  result: pid at start=23541, pid now=23541, crash-buffer entries for app=0
+
+== video
+  [19:44:58] launched, pid=23903
+  [19:45:00] tap 'Start video call'
+  [19:45:01] call connected
+  [19:45:03] in video call: pid=23903 recording sessions: [2353 ]
+  [19:45:06] tap 'Reload JS'
+  [19:45:08] JS reloaded
+  [19:45:11] after reload: pid=23903 recording sessions: [2353 ]
+  camera opened: 1, camera closed: 0
+  [19:45:14] tap 'Start video call'
+  [19:45:15] call connected
+  [19:45:17] video call after reload: pid=23903 recording sessions: [2353 2369 ]
+  [19:45:20] tap 'Hang up'
+  [19:45:25] hung up: pid=23903 recording sessions: [2353 ]
+  result: pid at start=23903, pid now=23903, crash-buffer entries for app=0
+
+== muted
+  [19:45:31] launched, pid=24309
+  [19:45:34] tap 'Start call'
+  [19:45:35] call connected
+  [19:45:40] tap 'Toggle mute'
+  [19:45:43] tap 'Toggle mute'
+  [19:45:47] tap 'Toggle mute'
+  [19:45:49] muted in call: pid=24309 recording sessions: [2385 ]
+  [19:45:51] tap 'Reload JS'
+  [19:45:53] JS reloaded
+  [19:45:56] after reload while muted: pid=24309 recording sessions: [2385 ]
+  [19:46:00] tap 'Start call'
+  [19:46:01] call connected
+  [19:46:03] call after reload: pid=24309 recording sessions: [2385 2401 ]
+  [19:46:05] tap 'Hang up'
+  [19:46:10] hung up: pid=24309 recording sessions: [2385 ]
+  result: pid at start=24309, pid now=24309, crash-buffer entries for app=0
+
+== releasedTrack
+  [19:46:17] launched, pid=24708
+  [19:46:19] tap 'Start call'
+  [19:46:20] call connected
+  [19:46:25] tap 'Release audio track'
+  [19:46:27] audio track released, stream kept: pid=24708 recording sessions: [2417 ]
+  [19:46:30] tap 'Reload JS'
+  [19:46:34] JS reloaded
+  [19:46:37] after reload: pid=24708 recording sessions: [2417 ]
+  'failed to dispose' warnings: 0
+  [19:46:39] tap 'Start call'
+  [19:46:41] call connected
+  [19:46:43] call after reload: pid=24708 recording sessions: [2417 2433 ]
+  [19:46:45] tap 'Hang up'
+  [19:46:50] hung up: pid=24708 recording sessions: [2417 ]
+  result: pid at start=24708, pid now=24708, crash-buffer entries for app=0
+
+== connecting
+  [19:46:55] launched, pid=25072
+  [19:46:58] tap 'Start call, reload when connecting'
+  [19:47:03] round 1: reloaded during connecting: pid=25072 recording sessions: [2449 ]
+  [19:47:05] tap 'Start call, reload when connecting'
+  [19:47:12] round 2: reloaded during connecting: pid=25072 recording sessions: [2449 2465 ]
+  [19:47:15] tap 'Start call, reload when connecting'
+  [19:47:21] round 3: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 ]
+  [19:47:23] tap 'Start call, reload when connecting'
+  [19:47:29] round 4: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 ]
+  [19:47:32] tap 'Start call, reload when connecting'
+  [19:47:38] round 5: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 2513 ]
+  [19:47:41] tap 'Start call, reload when connecting'
+  [19:47:48] round 6: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 ]
+  [19:47:50] tap 'Start call, reload when connecting'
+  [19:47:56] round 7: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 2545 ]
+  [19:47:59] tap 'Start call, reload when connecting'
+  [19:48:05] round 8: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 2545 2561 ]
+  [19:48:07] tap 'Start call, reload when connecting'
+  [19:48:15] round 9: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 2545 2561 2577 ]
+  [19:48:17] tap 'Start call, reload when connecting'
+  [19:48:23] round 10: reloaded during connecting: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 2545 2561 2577 2593 ]
+  reloads that landed while connecting: 10
+  recordings started before a reload: 10
+  [19:48:26] tap 'Start call'
+  [19:48:27] call connected
+  [19:48:29] call after the rounds: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 2545 2561 2577 2593 2609 ]
+  [19:48:32] tap 'Hang up'
+  [19:48:37] hung up: pid=25072 recording sessions: [2449 2465 2481 2497 2513 2529 2545 2561 2577 2593 ]
+  result: pid at start=25072, pid now=25072, crash-buffer entries for app=0
+
+== screenStart
+  [19:48:42] launched, pid=25992
+  [19:48:44] tap 'Share screen, then reload'
+  [19:48:52] tap 'Start now'
+  [19:48:55] JS reloaded
+  screen capture started: 1, screen tracks created: 1, projection stopped: 0
+  projection services running after reload: 1
+  result: pid at start=25992, pid now=25992, crash-buffer entries for app=0
+
+== screenActive
+  [19:49:05] launched, pid=26282
+  [19:49:07] tap 'Share screen'
+  [19:49:14] tap 'Start now'
+  [19:49:15] screen sharing
+  projection services running while sharing: 1
+  [19:49:20] tap 'Reload JS'
+  [19:49:23] JS reloaded
+  projection services running after reload: 1
+  result: pid at start=26282, pid now=26282, crash-buffer entries for app=0
+
+== twoReloads
+  [19:49:34] launched, pid=26580
+  [19:49:36] tap 'Start call'
+  [19:49:37] call connected
+  [19:49:39] in call: pid=26580 recording sessions: [2641 ]
+  [19:49:42] tap 'Reload JS'
+  [19:49:47] tap 'Reload JS'
+  JS loads during scenario: 2
+  [19:49:51] after two reloads: pid=26580 recording sessions: [2641 ]
+  [19:49:55] tap 'Start call'
+  [19:49:56] call connected
+  [19:49:58] call after reloads: pid=26580 recording sessions: [2641 2657 ]
+  [19:50:00] tap 'Hang up'
+  [19:50:05] hung up: pid=26580 recording sessions: [2641 ]
+  result: pid at start=26580, pid now=26580, crash-buffer entries for app=0

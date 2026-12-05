@@ -1,0 +1,222 @@
+===== midcall (app process only)
+12-04 19:42:33.600 22838 22893 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:42:39.366 22838 22919 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:42:39.661 22838 22919 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:42:39.684 22838 22925 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:42:39.721 22838 22919 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:42:48.122 22838 22893 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:43:26.308 22838 23068 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:43:26.454 22838 23068 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:43:26.469 22838 23072 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 1
+12-04 19:43:26.470 22838 23072 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:43:26.480 22838 23068 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:43:31.999 22838 23068 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:43:32.003 22838 23072 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:43:32.091 22838 23068 I ReactNativeJS: RNW_REPRO call closed
+
+===== noCall (app process only)
+12-04 19:43:44.525 23271 23302 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:43:51.608 23271 23302 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:43:58.131 23271 23404 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:43:58.360 23271 23404 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:43:58.376 23271 23408 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:43:58.384 23271 23404 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:44:04.151 23271 23404 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:44:04.153 23271 23408 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:44:04.267 23271 23404 I ReactNativeJS: RNW_REPRO call closed
+
+===== afterHangup (app process only)
+12-04 19:44:12.136 23541 23573 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:44:17.344 23541 23590 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:44:17.673 23541 23590 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:44:17.695 23541 23595 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:44:17.721 23541 23590 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:44:23.487 23541 23590 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:44:23.491 23541 23595 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:44:23.585 23541 23590 I ReactNativeJS: RNW_REPRO call closed
+12-04 19:44:32.559 23541 23573 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:44:39.103 23541 23758 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:44:39.381 23541 23758 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:44:39.406 23541 23762 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:44:39.439 23541 23758 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:44:45.201 23541 23758 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:44:45.207 23541 23762 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:44:45.284 23541 23758 I ReactNativeJS: RNW_REPRO call closed
+
+===== video (app process only)
+12-04 19:44:52.631 23903 23936 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:44:58.166 23903 23951 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:44:58.310 23903 24028 D CameraCaptureController: failed to find device with id: null
+12-04 19:44:58.390 23903 24030 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraOpening: cameraName=1
+12-04 19:44:58.975 23903 23951 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:44:59.068 23903 23956 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:44:59.090 23903 23951 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:45:06.020 23903 23936 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:45:12.437 23903 24112 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:45:12.597 23903 24028 D CameraCaptureController: failed to find device with id: null
+12-04 19:45:12.652 23903 24175 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraOpening: cameraName=1
+12-04 19:45:12.826 23903 24112 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:45:12.841 23903 24116 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 1
+12-04 19:45:12.841 23903 24116 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:45:12.861 23903 24112 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: Session 0: Exception while stopping repeating: 
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: android.hardware.camera2.CameraAccessException: CAMERA_ERROR (3): cancelRequest:609: Camera 1: Error clearing streaming request: Function not implemented (-38)
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: 	at android.hardware.camera2.CameraManager.throwAsPublicException(CameraManager.java:1633)
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: Caused by: android.os.ServiceSpecificException: cancelRequest:609: Camera 1: Error clearing streaming request: Function not implemented (-38) (code 10)
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 19:45:12.997 23903 24030 E CameraCaptureSession: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 19:45:12.998 23903 24030 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraClosed
+12-04 19:45:18.190 23903 24112 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:45:18.200 23903 24116 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:45:18.695 23903 24028 I org.webrtc.Logging: SurfaceTextureHelper: dispose()
+12-04 19:45:18.695 23903 24175 D com.oney.WebRTCModule.WebRTCModule: CameraEventsHandler.onCameraClosed
+12-04 19:45:18.710 23903 24112 I ReactNativeJS: RNW_REPRO call closed
+
+===== muted (app process only)
+12-04 19:45:26.188 24309 24340 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:45:31.673 24309 24356 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:45:31.950 24309 24356 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:45:31.965 24309 24360 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:45:31.975 24309 24356 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:45:38.392 24309 24356 I ReactNativeJS: RNW_REPRO muted
+12-04 19:45:41.790 24309 24356 I ReactNativeJS: RNW_REPRO unmuted
+12-04 19:45:45.164 24309 24356 I ReactNativeJS: RNW_REPRO muted
+12-04 19:45:50.891 24309 24340 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:45:57.665 24309 24569 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:45:57.849 24309 24569 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:45:57.861 24309 24573 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 1
+12-04 19:45:57.861 24309 24573 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:45:57.889 24309 24569 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:46:03.238 24309 24569 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:46:03.243 24309 24573 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:46:03.307 24309 24569 I ReactNativeJS: RNW_REPRO call closed
+
+===== releasedTrack (app process only)
+12-04 19:46:11.378 24708 24740 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:46:17.717 24708 24760 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:46:17.955 24708 24760 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:46:17.966 24708 24760 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:46:17.971 24708 24764 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:46:23.749 24708 24760 I ReactNativeJS: RNW_REPRO audio track released
+12-04 19:46:30.491 24708 24740 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:46:37.465 24708 24928 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:46:37.631 24708 24928 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:46:37.638 24708 24932 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 1
+12-04 19:46:37.638 24708 24932 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:46:37.665 24708 24928 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:46:43.014 24708 24928 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:46:43.016 24708 24932 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:46:43.071 24708 24928 I ReactNativeJS: RNW_REPRO call closed
+
+===== connecting (app process only)
+12-04 19:46:50.924 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:46:56.083 25072 25119 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:46:56.277 25072 25119 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:46:56.277 25072 25119 I ReactNativeJS: RNW_REPRO reloading 2 ms into connecting
+12-04 19:46:56.296 25072 25123 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:46:56.826 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:03.733 25072 25217 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:03.950 25072 25217 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:03.951 25072 25217 I ReactNativeJS: RNW_REPRO reloading 40 ms into connecting
+12-04 19:47:03.964 25072 25221 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 1
+12-04 19:47:03.964 25072 25221 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:03.974 25072 25217 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:47:05.285 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:12.602 25072 25278 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:12.885 25072 25278 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:12.886 25072 25278 I ReactNativeJS: RNW_REPRO reloading 23 ms into connecting
+12-04 19:47:12.917 25072 25282 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 2
+12-04 19:47:12.917 25072 25282 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:12.953 25072 25278 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:47:14.630 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:21.465 25072 25338 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:21.622 25072 25338 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:21.622 25072 25338 I ReactNativeJS: RNW_REPRO reloading 9 ms into connecting
+12-04 19:47:21.629 25072 25342 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 3
+12-04 19:47:21.629 25072 25342 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:21.648 25072 25338 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:47:22.801 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:30.284 25072 25402 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:30.505 25072 25402 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:30.506 25072 25402 I ReactNativeJS: RNW_REPRO reloading 20 ms into connecting
+12-04 19:47:30.522 25072 25406 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 4
+12-04 19:47:30.522 25072 25406 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:31.734 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:39.251 25072 25462 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:39.413 25072 25462 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:39.414 25072 25462 I ReactNativeJS: RNW_REPRO reloading 36 ms into connecting
+12-04 19:47:39.419 25072 25466 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 5
+12-04 19:47:39.420 25072 25466 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:39.448 25072 25462 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:47:41.006 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:48.282 25072 25522 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:48.467 25072 25522 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:48.467 25072 25522 I ReactNativeJS: RNW_REPRO reloading 34 ms into connecting
+12-04 19:47:48.476 25072 25526 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 6
+12-04 19:47:48.476 25072 25526 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:48.486 25072 25522 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:47:49.850 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:47:57.344 25072 25584 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:47:57.508 25072 25584 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:47:57.509 25072 25584 I ReactNativeJS: RNW_REPRO reloading 24 ms into connecting
+12-04 19:47:57.518 25072 25588 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 7
+12-04 19:47:57.518 25072 25588 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:47:57.546 25072 25584 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:47:59.003 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:48:06.167 25072 25646 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:48:06.371 25072 25646 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:48:06.372 25072 25646 I ReactNativeJS: RNW_REPRO reloading 26 ms into connecting
+12-04 19:48:06.383 25072 25650 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 8
+12-04 19:48:06.383 25072 25650 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:48:07.894 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:48:15.107 25072 25722 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:48:15.303 25072 25722 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:48:15.303 25072 25722 I ReactNativeJS: RNW_REPRO reloading 3 ms into connecting
+12-04 19:48:15.313 25072 25727 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 9
+12-04 19:48:15.314 25072 25727 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:48:16.528 25072 25103 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:48:24.206 25072 25816 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:48:24.426 25072 25816 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:48:24.447 25072 25821 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 10
+12-04 19:48:24.449 25072 25821 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:48:24.475 25072 25816 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:48:29.921 25072 25816 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:48:29.925 25072 25821 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:48:29.980 25072 25816 I ReactNativeJS: RNW_REPRO call closed
+
+===== screenStart (app process only)
+12-04 19:48:37.614 25992 26025 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:48:43.033 25992 26041 I ReactNativeJS: RNW_REPRO screen requested
+12-04 19:48:50.420 25992 25992 I MediaProjectionService: Media projection service started
+12-04 19:48:50.584 25992 26196 I org.webrtc.Logging: SurfaceTextureHelper: Setting listener to org.webrtc.ScreenCapturerAndroid@60f98eb
+12-04 19:48:52.025 25992 26025 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:48:52.057 25992 26009 W System  : A resource failed to call Surface.release. 
+
+===== screenActive (app process only)
+12-04 19:49:00.432 26282 26314 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:49:05.708 26282 26330 I ReactNativeJS: RNW_REPRO screen requested
+12-04 19:49:12.514 26282 26282 I MediaProjectionService: Media projection service started
+12-04 19:49:12.624 26282 26474 I org.webrtc.Logging: SurfaceTextureHelper: Setting listener to org.webrtc.ScreenCapturerAndroid@a8eff65
+12-04 19:49:12.634 26282 26330 I ReactNativeJS: RNW_REPRO screen sharing
+12-04 19:49:19.442 26282 26296 W System  : A resource failed to call Surface.release. 
+12-04 19:49:19.469 26282 26314 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+
+===== twoReloads (app process only)
+12-04 19:49:29.078 26580 26613 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:49:34.478 26580 26629 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:49:34.716 26580 26629 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:49:34.726 26580 26634 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:49:34.735 26580 26629 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:49:41.982 26580 26613 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:49:46.437 26580 26613 I org.webrtc.Logging: PeerConnectionFactory: PeerConnectionFactory was initialized without an injected Loggable. Any existing Loggable will be deleted.
+12-04 19:49:52.812 26580 26798 I ReactNativeJS: RNW_REPRO call starting
+12-04 19:49:52.993 26580 26798 I ReactNativeJS: RNW_REPRO call connecting
+12-04 19:49:53.003 26580 26802 W org.webrtc.Logging: WebRtcAudioRecordExternal: Potential microphone conflict. Active sessions: 1
+12-04 19:49:53.003 26580 26802 I org.webrtc.Logging: WebRtcAudioRecordExternal: startRecording
+12-04 19:49:53.028 26580 26798 I ReactNativeJS: RNW_REPRO call connected
+12-04 19:49:58.401 26580 26798 I ReactNativeJS: RNW_REPRO hung up
+12-04 19:49:58.405 26580 26802 I org.webrtc.Logging: WebRtcAudioRecordExternal: stopRecording
+12-04 19:49:58.494 26580 26798 I ReactNativeJS: RNW_REPRO call closed
+
